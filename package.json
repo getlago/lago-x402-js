@@ -121,7 +121,7 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.72.2",
     "undici": "^8.12.4",
-    "viem": "2.57.19",
+    "viem": "2.58.7",
     "vitest": "^5.1.0"
   }
 }
